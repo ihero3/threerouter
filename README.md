@@ -4,16 +4,7 @@
 
 > 这是 [https://threerouter.com/home](https://threerouter.com/home) 首页的完整内容导出（中文版）。
 ---
-
-## 顶部导航栏
-
-| 元素 | 内容 |
-|---|---|
-| Logo | Three Router |
 | 限时活动 | 限时：免费 10$ tokens |
-| 语言切换 | 中文 / EN |
-| 主题切换 | 浅色 / 深色模式 |
-| 主操作 | 登录 |
 
 ---
 
